@@ -1,44 +1,44 @@
 {
-    "shi": 0.55062,
+    "shi": 0.55196,
     "health_percent": 68.42,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "94:22:18",
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt crippling power grid"
-        },
-        {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barrier: port sanctions and logistics paralysis"
-        },
-        {
             "loc": "Lagos, Nigeria",
-            "deviation": "High debt: sovereign default risk and FX illiquidity"
+            "deviation": "Port congestion and customs clearance delays"
+        },
+        {
+            "loc": "Karachi, Pakistan",
+            "deviation": "Energy grid instability and circular debt chokepoint"
+        },
+        {
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Import licensing barriers and trade documentation bottlenecks"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption digital governance and trade facilitation"
+            "protocol": "Automated customs clearance and trade facilitation"
         },
         {
-            "loc": "Munich, Germany",
-            "protocol": "Industrial innovation and energy grid modernization"
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone regulatory reforms and anti-corruption digital ledger"
         },
         {
-            "loc": "Toronto, Canada",
-            "protocol": "Fiscal policy reform and fintech regulatory sandbox"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance innovation and blockchain public registries"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 98% CAPACITY | YANGON PORT QUEUE EXCEEDS 14 DAYS | LAGOS NAIRA VOLATILITY SPIKES 12% | SINGAPORE SHI INDEX HOLDS AT 94.2 | MUNICH INNOVATION OUTPUT +5.3% | TORONTO DEBT-TO-GDP STABILIZES AT 78.1%",
-    "last_updated": "2026-11-29 17:27:22",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS PORT QUEUES EXCEED 72 HOURS; NAIRA VOLATILITY SPIKING. MONITOR APAC SUPPLY CHAIN REROUTING AND WEST AFRICAN GRID STRESS.",
+    "last_updated": "2026-11-29 23:17:53",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
+        "P": 0.87,
         "F": 1.12,
-        "T": 0.97,
+        "T": 0.95,
         "B": 2.3,
         "C": 1.05
     },
