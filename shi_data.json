@@ -1,52 +1,52 @@
 {
-    "shi": 0.97875,
-    "health_percent": 87.42,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:33:12",
+    "shi": 0.55062,
+    "health_percent": 68.42,
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "GRID COLLAPSE",
+    "collapse_timer": "94:22:18",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Port congestion and fuel subsidy debt"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Circular debt and energy chokepoints"
+            "deviation": "Energy chokepoint: circular debt crippling power grid"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "Trade barriers and currency controls"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barrier: port sanctions and logistics paralysis"
+        },
+        {
+            "loc": "Lagos, Nigeria",
+            "deviation": "High debt: sovereign default risk and FX illiquidity"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade hub and anti-corruption protocols"
+            "protocol": "Anti-corruption digital governance and trade facilitation"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability and innovation protocols"
+            "loc": "Munich, Germany",
+            "protocol": "Industrial innovation and energy grid modernization"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain integration"
+            "loc": "Toronto, Canada",
+            "protocol": "Fiscal policy reform and fintech regulatory sandbox"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS PORT BACKLOG EXCEEDS 14 DAYS; GRAIN SHIPMENTS DELAYED. KARACHI GRID LOAD SHEDDING HITS STAGE 4. BUENOS AIRES PESO PARALLEL RATE WIDENS. SINGAPORE STI INDEX UP 1.2%. ZURICH PRIVATE BANKING INFLOWS SURGE. TALLINN E-RESIDENCY APPLICATIONS HIT RECORD HIGH.",
-    "last_updated": "2026-11-29 08:55:33",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 98% CAPACITY | YANGON PORT QUEUE EXCEEDS 14 DAYS | LAGOS NAIRA VOLATILITY SPIKES 12% | SINGAPORE SHI INDEX HOLDS AT 94.2 | MUNICH INNOVATION OUTPUT +5.3% | TORONTO DEBT-TO-GDP STABILIZES AT 78.1%",
+    "last_updated": "2026-11-29 17:27:22",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
         "F": 1.12,
-        "T": 0.93,
-        "B": 1.67,
-        "C": 0.78
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.1258,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
