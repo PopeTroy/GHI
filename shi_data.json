@@ -1,52 +1,52 @@
 {
-    "shi": 0.30582,
-    "health_percent": 42.57,
-    "location": "KARACHI, PAKISTAN",
+    "shi": 0.55062,
+    "health_percent": 68.42,
+    "location": "ROTTERDAM, NETHERLANDS",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
+            "loc": "Suez Canal, Egypt",
+            "deviation": "Geopolitical transit restrictions and vessel queuing delays"
+        },
+        {
+            "loc": "Frankfurt, Germany",
+            "deviation": "Energy grid chokepoint and industrial gas dependency"
+        },
+        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and customs delays"
-        },
-        {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid chokepoints and fuel scarcity"
-        },
-        {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and banking sanctions"
+            "deviation": "Sovereign debt distress and port clearance backlog"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
-        },
-        {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reforms and innovation hub incentives"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Transparent regulatory framework and financial innovation sandbox"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance integration and blockchain-based business registration"
+            "protocol": "E-governance anti-corruption digital identity protocol"
+        },
+        {
+            "loc": "Auckland, New Zealand",
+            "protocol": "Trade facilitation reform and supply chain resilience act"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | CRITICAL: KARACHI SUPPLY CHAIN BREAK IMMINENT. BOTTLENECK NODES ESCALATING. HIGH SHI NODES STABLE. RECOMMEND IMMEDIATE PROTOCOL DEPLOYMENT.",
-    "last_updated": "2026-11-30 04:19:18",
+    "scroller_feed": "CRITICAL: ROTTERDAM, NETHERLANDS TARGETED FOR SUPPLY CHAIN BREAK | ALERT: ROTTERDAM CORRIDOR STRESS DETECTED. SHI INDEX DIPPING BELOW THRESHOLD. MONITOR SUEZ AND FRANKFURT CHOKEPOINTS. DEPLOY PROTOCOL ALPHA TO HIGH-SHI NODES.",
+    "last_updated": "2026-11-30 15:49:36",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
+        "P": 0.85,
         "F": 1.12,
-        "T": 0.95,
-        "B": 2.34,
-        "C": 1.67
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
-        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
-        "kama_compression_ratio": 0.5743,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
