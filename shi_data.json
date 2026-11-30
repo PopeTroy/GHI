@@ -1,52 +1,52 @@
 {
-    "shi": 0.55196,
-    "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
+    "shi": 0.30582,
+    "health_percent": 42.57,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:30",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Port congestion and customs clearance delays"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy grid instability and circular debt chokepoint"
+            "deviation": "Port congestion and customs delays"
         },
         {
-            "loc": "Jakarta, Indonesia",
-            "deviation": "Import licensing barriers and trade documentation bottlenecks"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Energy grid chokepoints and fuel scarcity"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and banking sanctions"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and trade facilitation"
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
             "loc": "Dubai, UAE",
-            "protocol": "Free zone regulatory reforms and anti-corruption digital ledger"
+            "protocol": "Free zone policy reforms and innovation hub incentives"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance innovation and blockchain public registries"
+            "protocol": "E-governance integration and blockchain-based business registration"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS PORT QUEUES EXCEED 72 HOURS; NAIRA VOLATILITY SPIKING. MONITOR APAC SUPPLY CHAIN REROUTING AND WEST AFRICAN GRID STRESS.",
-    "last_updated": "2026-11-29 23:17:53",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | CRITICAL: KARACHI SUPPLY CHAIN BREAK IMMINENT. BOTTLENECK NODES ESCALATING. HIGH SHI NODES STABLE. RECOMMEND IMMEDIATE PROTOCOL DEPLOYMENT.",
+    "last_updated": "2026-11-30 04:19:18",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.87,
+        "P": 0.78,
         "F": 1.12,
         "T": 0.95,
-        "B": 2.3,
-        "C": 1.05
+        "B": 2.34,
+        "C": 1.67
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
+        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
+        "kama_compression_ratio": 0.5743,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
