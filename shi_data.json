@@ -1,44 +1,44 @@
 {
-    "shi": 0.55062,
-    "health_percent": 68.42,
-    "location": "ROTTERDAM, NETHERLANDS",
+    "shi": 0.55243,
+    "health_percent": 78.45,
+    "location": "SINGAPORE, SINGAPORE",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:33",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
             "loc": "Suez Canal, Egypt",
-            "deviation": "Geopolitical transit restrictions and vessel queuing delays"
+            "deviation": "Trade barrier - vessel traffic restrictions"
         },
         {
             "loc": "Frankfurt, Germany",
-            "deviation": "Energy grid chokepoint and industrial gas dependency"
+            "deviation": "Energy chokepoint - natural gas supply volatility"
         },
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Sovereign debt distress and port clearance backlog"
+            "deviation": "High debt - sovereign default risk"
         }
     ],
     "high_shi": [
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Transparent regulatory framework and financial innovation sandbox"
+            "protocol": "Anti-corruption - transparent banking governance"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance anti-corruption digital identity protocol"
+            "loc": "Helsinki, Finland",
+            "protocol": "Innovation - digital public administration"
         },
         {
             "loc": "Auckland, New Zealand",
-            "protocol": "Trade facilitation reform and supply chain resilience act"
+            "protocol": "Policy reforms - trade facilitation"
         }
     ],
-    "scroller_feed": "CRITICAL: ROTTERDAM, NETHERLANDS TARGETED FOR SUPPLY CHAIN BREAK | ALERT: ROTTERDAM CORRIDOR STRESS DETECTED. SHI INDEX DIPPING BELOW THRESHOLD. MONITOR SUEZ AND FRANKFURT CHOKEPOINTS. DEPLOY PROTOCOL ALPHA TO HIGH-SHI NODES.",
-    "last_updated": "2026-11-30 15:49:36",
+    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE ALERT: CRITICAL SUPPLY CHAIN VULNERABILITY DETECTED AT PRIMARY NODE. BOTTLENECK INTENSITY RISING IN ENERGY AND DEBT SECTORS. STABLE NODES MAINTAINING SHI THRESHOLDS. IMMEDIATE PROTOCOL DEPLOYMENT RECOMMENDED.",
+    "last_updated": "2026-12-01 06:13:48",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
+        "P": 0.88,
         "F": 1.12,
-        "T": 0.97,
+        "T": 0.94,
         "B": 2.3,
         "C": 1.05
     },
@@ -46,7 +46,7 @@
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "kama_compression_ratio": 0.2155,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
