@@ -1,52 +1,52 @@
 {
-    "shi": 0.55243,
-    "health_percent": 78.45,
-    "location": "SINGAPORE, SINGAPORE",
+    "shi": 0.73531,
+    "health_percent": 64.89,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Suez Canal, Egypt",
-            "deviation": "Trade barrier - vessel traffic restrictions"
-        },
-        {
-            "loc": "Frankfurt, Germany",
-            "deviation": "Energy chokepoint - natural gas supply volatility"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "High debt - sovereign default risk"
+            "deviation": "Severe port congestion and chronic energy chokepoints"
+        },
+        {
+            "loc": "Lagos, Nigeria",
+            "deviation": "Elevated sovereign debt and restrictive trade barriers"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Decaying transport infrastructure and regulatory volatility"
         }
     ],
     "high_shi": [
         {
+            "loc": "Singapore, Singapore",
+            "protocol": "AI-driven customs automation and blockchain anti-corruption ledger"
+        },
+        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Anti-corruption - transparent banking governance"
+            "protocol": "Fiscal debt stabilization and decentralized finance innovation"
         },
         {
             "loc": "Helsinki, Finland",
-            "protocol": "Innovation - digital public administration"
-        },
-        {
-            "loc": "Auckland, New Zealand",
-            "protocol": "Policy reforms - trade facilitation"
+            "protocol": "Smart-grid modernization and circular economy policy reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE ALERT: CRITICAL SUPPLY CHAIN VULNERABILITY DETECTED AT PRIMARY NODE. BOTTLENECK INTENSITY RISING IN ENERGY AND DEBT SECTORS. STABLE NODES MAINTAINING SHI THRESHOLDS. IMMEDIATE PROTOCOL DEPLOYMENT RECOMMENDED.",
-    "last_updated": "2026-12-01 06:13:48",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | KHI PORT THROUGHPUT -22% | LAGOS DEBT SERVICE 68% OF REVENUE | ZURICH FINTECH INDEX +5.2% | HELSINKI GRID UPTIME 99.98%",
+    "last_updated": "2026-12-02 02:46:04",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.88,
-        "F": 1.12,
-        "T": 0.94,
-        "B": 2.3,
-        "C": 1.05
+        "P": 0.82,
+        "F": 1.05,
+        "T": 0.91,
+        "B": 1.37,
+        "C": 1.12
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "active_eye": "SHARINGAN_THREE_TOMOE",
+        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
+        "kama_compression_ratio": 0.3511,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
