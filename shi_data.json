@@ -1,52 +1,52 @@
 {
-    "shi": 0.73531,
-    "health_percent": 64.89,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "shi": 1.21338,
+    "health_percent": 68.42,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Severe port congestion and chronic energy chokepoints"
-        },
-        {
             "loc": "Lagos, Nigeria",
-            "deviation": "Elevated sovereign debt and restrictive trade barriers"
+            "deviation": "Energy chokepoint: grid instability and fuel subsidy removal"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Decaying transport infrastructure and regulatory volatility"
+            "loc": "Nairobi, Kenya",
+            "deviation": "Trade barrier: port congestion and customs delays"
+        },
+        {
+            "loc": "Dhaka, Bangladesh",
+            "deviation": "High debt: external debt servicing crowding out infrastructure"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "AI-driven customs automation and blockchain anti-corruption ledger"
+            "protocol": "Anti-corruption digital governance and trade facilitation"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Fiscal debt stabilization and decentralized finance innovation"
+            "loc": "Tallinn, Estonia",
+            "protocol": "Policy reforms: e-residency and blockchain public registries"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Smart-grid modernization and circular economy policy reforms"
+            "loc": "Dubai, UAE",
+            "protocol": "Innovation hub: free zone regulatory sandboxes and energy diversification"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | KHI PORT THROUGHPUT -22% | LAGOS DEBT SERVICE 68% OF REVENUE | ZURICH FINTECH INDEX +5.2% | HELSINKI GRID UPTIME 99.98%",
-    "last_updated": "2026-12-02 02:46:04",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | GHI ALERT: LAGOS BOTTLENECK SEVERITY RISING; P-PROTOCOL DEPLOYMENT IN TALLINN SHOWS +12% SHI GAIN; MONITOR GRID COLLAPSE TIMER IN KARACHI.",
+    "last_updated": "2026-12-03 01:07:30",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.82,
-        "F": 1.05,
+        "F": 1.15,
         "T": 0.91,
-        "B": 1.37,
-        "C": 1.12
+        "B": 1.34,
+        "C": 0.76
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "SHARINGAN_THREE_TOMOE",
-        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
-        "kama_compression_ratio": 0.3511,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
