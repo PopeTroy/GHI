@@ -1,46 +1,46 @@
 {
-    "shi": 1.02512,
+    "shi": 1.27533,
     "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
+            "loc": "Karachi, Pakistan",
+            "deviation": "Port congestion and energy chokepoints"
+        },
+        {
             "loc": "Lagos, Nigeria",
-            "deviation": "Energy chokepoint: national grid instability causing 12-hour daily outages"
+            "deviation": "High debt servicing and trade barriers"
         },
         {
-            "loc": "Apapa Port, Nigeria",
-            "deviation": "Trade barrier: customs clearance delays averaging 14 days"
-        },
-        {
-            "loc": "Abuja, Nigeria",
-            "deviation": "High debt: debt service-to-revenue ratio at 88%"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Civil unrest and logistics disruption"
         }
     ],
     "high_shi": [
         {
-            "loc": "Kigali, Rwanda",
-            "protocol": "Anti-corruption digital land registry"
+            "loc": "Singapore, Singapore",
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Innovation sandbox for fintech and green energy"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial stability and innovation hubs"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "Policy reform: 100% e-government interoperability"
+            "protocol": "E-governance and policy reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | GHI ALERT: LAGOS GRID STRESS AT 94% CAPACITY; CAPITAL FLIGHT DETECTED IN NGN CORRIDOR; MONITOR APAPA PORT CONGESTION FOR SUPPLY CHAIN BREAK.",
-    "last_updated": "2026-12-04 13:41:07",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: REGIONAL TRADE VOLATILITY SPIKES AS PORT BOTTLENECKS INTENSIFY; GHI ENGINE RECOMMENDS IMMEDIATE PROTOCOL DEPLOYMENT IN HIGH-IMPACT ZONES TO PREVENT CASCADE FAILURE.",
+    "last_updated": "2026-12-04 21:40:32",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
+        "P": 0.87,
         "F": 1.12,
         "T": 0.95,
         "B": 1.34,
-        "C": 0.87
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
