@@ -1,5 +1,5 @@
 {
-    "shi": 0.55062,
+    "shi": 0.54542,
     "health_percent": 68.42,
     "location": "KARACHI, PAKISTAN",
     "collapse_type": "GRID COLLAPSE",
@@ -7,15 +7,15 @@
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt crippling power grid"
+            "deviation": "Energy chokepoint: circular debt and grid instability"
         },
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Trade barrier: port congestion and forex restrictions"
+            "loc": "Lima, Peru",
+            "deviation": "Trade barrier: port congestion and customs delays"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High debt: sovereign default risk and currency controls"
+            "loc": "Cairo, Egypt",
+            "deviation": "High debt: sovereign debt servicing crowding out imports"
         }
     ],
     "high_shi": [
@@ -24,20 +24,20 @@
             "protocol": "Anti-corruption and digital trade facilitation"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory resilience and innovation hub"
+            "loc": "Munich, Germany",
+            "protocol": "Industrial innovation and energy diversification"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain public services"
+            "loc": "Toronto, Canada",
+            "protocol": "Fiscal transparency and fintech regulation"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | GHI ALERT: KARACHI GRID LOAD CRITICAL AT 94%; LAGOS PORT CONGESTION HITS 72-HOUR BACKLOG; BUENOS AIRES SOVEREIGN YIELDS SPIKE TO 28%. DEPLOYING PROTOCOL P TO HIGH-IMPACT NODES.",
-    "last_updated": "2026-12-05 11:49:14",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | GHI ALERT: KARACHI GRID STRESS AT 89% CAPACITY; SINGAPORE SHI INDEX RISES TO 94.2; LIMA PORT BACKLOG CLEARS 12K TEU.",
+    "last_updated": "2026-12-05 19:34:47",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 1.12,
+        "P": 0.82,
+        "F": 1.15,
         "T": 0.97,
         "B": 2.3,
         "C": 1.05
