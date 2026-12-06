@@ -1,21 +1,21 @@
 {
-    "shi": 1.18227,
-    "health_percent": 67.42,
-    "location": "LAGOS, NIGERIA",
+    "shi": 0.97418,
+    "health_percent": 78.42,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:33",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Severe port congestion and customs clearance delays"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy grid chokepoint and circular debt"
+            "deviation": "Port congestion and customs delays"
         },
         {
-            "loc": "Cairo, Egypt",
-            "deviation": "High sovereign debt and restrictive currency controls"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Energy grid chokepoints and fuel subsidies"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and civil unrest disrupting logistics"
         }
     ],
     "high_shi": [
@@ -24,29 +24,29 @@
             "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance innovation and blockchain land registry"
+            "loc": "Rotterdam, Netherlands",
+            "protocol": "Smart port infrastructure and green energy integration"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability reforms and transparent regulatory sandbox"
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone policy reforms and blockchain trade finance"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS PORT THROUGHPUT DOWN 18%; KARACHI LOAD-SHEDDING HITS 8HRS DAILY; CAIRO BOND YIELDS SPIKE 240BPS. GHI ENGINE RECALIBRATING STABILITY INDEX ACROSS EMERGING CORRIDORS.",
-    "last_updated": "2026-12-06 01:13:07",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: CRITICAL SUPPLY CHAIN VULNERABILITY DETECTED IN SOUTH ASIA. KARACHI PRIMARY NODE TRENDING TOWARD COLLAPSE. IMMEDIATE PROTOCOL P DEPLOYMENT RECOMMENDED.",
+    "last_updated": "2026-12-06 08:55:54",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.91,
-        "B": 1.34,
-        "C": 0.78
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.97,
+        "B": 1.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3258,
+        "kama_compression_ratio": 0.2158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
