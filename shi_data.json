@@ -1,52 +1,52 @@
 {
-    "shi": 2.40502,
-    "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
+    "shi": 1.26282,
+    "health_percent": 73.45,
+    "location": "DUBAI, UAE",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:30",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
             "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Yangon, Myanmar",
+            "loc": "Lagos, Nigeria",
             "deviation": "Trade barriers and port congestion"
         },
         {
-            "loc": "Khartoum, Sudan",
-            "deviation": "High debt and currency instability"
+            "loc": "Yangon, Myanmar",
+            "deviation": "High debt and civil unrest disruption"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade facilitation"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Anti-corruption and financial transparency"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability and innovation"
+            "loc": "Singapore, Singapore",
+            "protocol": "Innovation hub and trade facilitation"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain public services"
+            "protocol": "Digital governance and e-residency reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: PORT DELAYS IN SOUTHEAST ASIA SPREADING TO INDIAN OCEAN LANES; ENERGY SUBSIDIES UNDER REVIEW IN SOUTH ASIA; DIGITAL ID ROLLOUT ACCELERATING IN BALTIC STATES.",
-    "last_updated": "2026-12-06 17:41:40",
+    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE ACTIVE: DUBAI FLAGGED HIGH-IMPACT; SUPPLY CHAIN BREAK TIMER RUNNING; MONITOR KARACHI ENERGY GRID AND LAGOS PORT BOTTLENECKS.",
+    "last_updated": "2026-12-06 23:39:10",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.87,
-        "F": 0.92,
-        "T": 1.05,
-        "B": 0.68,
-        "C": 0.74
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.97,
+        "B": 1.35,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "kama_compression_ratio": 0.2655,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
