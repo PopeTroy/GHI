@@ -1,52 +1,52 @@
 {
-    "shi": 0.97418,
-    "health_percent": 78.42,
-    "location": "KARACHI, PAKISTAN",
+    "shi": 2.40502,
+    "health_percent": 68.42,
+    "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and customs delays"
-        },
-        {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid chokepoints and fuel subsidies"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
             "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and civil unrest disrupting logistics"
+            "deviation": "Trade barriers and port congestion"
+        },
+        {
+            "loc": "Khartoum, Sudan",
+            "deviation": "High debt and currency instability"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption and digital trade facilitation"
         },
         {
-            "loc": "Rotterdam, Netherlands",
-            "protocol": "Smart port infrastructure and green energy integration"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulatory stability and innovation"
         },
         {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reforms and blockchain trade finance"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and blockchain public services"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: CRITICAL SUPPLY CHAIN VULNERABILITY DETECTED IN SOUTH ASIA. KARACHI PRIMARY NODE TRENDING TOWARD COLLAPSE. IMMEDIATE PROTOCOL P DEPLOYMENT RECOMMENDED.",
-    "last_updated": "2026-12-06 08:55:54",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: PORT DELAYS IN SOUTHEAST ASIA SPREADING TO INDIAN OCEAN LANES; ENERGY SUBSIDIES UNDER REVIEW IN SOUTH ASIA; DIGITAL ID ROLLOUT ACCELERATING IN BALTIC STATES.",
+    "last_updated": "2026-12-06 17:41:40",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 1.12,
-        "T": 0.97,
-        "B": 1.3,
-        "C": 1.05
+        "P": 0.87,
+        "F": 0.92,
+        "T": 1.05,
+        "B": 0.68,
+        "C": 0.74
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2158,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
