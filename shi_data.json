@@ -1,52 +1,52 @@
 {
-    "shi": 1.18681,
-    "health_percent": 78.45,
-    "location": "ROTTERDAM, NETHERLANDS",
+    "shi": 0.55062,
+    "health_percent": 68.42,
+    "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Suez Canal, Egypt",
-            "deviation": "Geopolitical transit restrictions and vessel queuing"
-        },
-        {
-            "loc": "Frankfurt, Germany",
-            "deviation": "Energy grid chokepoint and industrial gas dependency"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Port congestion and customs delays"
         },
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Sovereign debt distress and port clearance delays"
+            "deviation": "Energy grid chokepoints and circular debt"
+        },
+        {
+            "loc": "Cairo, Egypt",
+            "deviation": "High sovereign debt and import restrictions"
         }
     ],
     "high_shi": [
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Transparent regulatory sandbox and anti-corruption oversight"
-        },
-        {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade documentation and innovation grants"
+            "protocol": "Digital trade documentation and anti-corruption automation"
         },
         {
-            "loc": "Oslo, Norway",
-            "protocol": "Sovereign wealth fund stabilization and green energy transition"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance policy reforms and blockchain land registry"
+        },
+        {
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone innovation hubs and regulatory sandboxes"
         }
     ],
-    "scroller_feed": "CRITICAL: ROTTERDAM, NETHERLANDS TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: ROTTERDAM IDENTIFIED AS PRIMARY HIGH-IMPACT NODE. MONITOR SUEZ TRANSIT DELAYS AND FRANKFURT ENERGY LOAD. SHI NODES HOLDING STEADY AT 82.3 INDEX.",
-    "last_updated": "2026-12-08 05:11:34",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | PRIMARY HIGH IMPACT: LAGOS, NIGERIA. COLLAPSE RISK: SUPPLY CHAIN BREAK. TIMER: 48:32:10. BOTTLENECKS: LAGOS, KARACHI, CAIRO. STABLE SHI NODES: SINGAPORE, TALLINN, DUBAI.",
+    "last_updated": "2026-12-08 16:45:08",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.91,
-        "B": 1.37,
-        "C": 0.76
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
