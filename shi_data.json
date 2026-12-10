@@ -3,7 +3,7 @@
     "health_percent": 68.42,
     "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
@@ -11,11 +11,11 @@
         },
         {
             "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and import controls"
+            "deviation": "Trade barriers and high sovereign debt"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and civil unrest"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Grid instability and banking sector freeze"
         }
     ],
     "high_shi": [
@@ -25,15 +25,15 @@
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial innovation and regulatory stability"
+            "protocol": "Financial stability and innovation hub"
         },
         {
             "loc": "Tallinn, Estonia",
             "protocol": "E-governance and blockchain integration"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS PORT CONGESTION HITS 18-DAY HIGH; REGIONAL CONTAGION RISK ELEVATED. MONITOR NAIRA VOLATILITY AND ENERGY SUBSIDIES.",
-    "last_updated": "2026-12-09 14:52:41",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | LAGOS PORT CONGESTION METRICS RISING; NAIRA VOLATILITY MONITORED; CBN INTERVENTION WINDOW OPEN.",
+    "last_updated": "2026-12-10 05:23:14",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.87,
