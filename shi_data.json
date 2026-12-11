@@ -1,52 +1,52 @@
 {
-    "shi": 0.42656,
-    "health_percent": 73.85,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "HYPER-INFLATION",
-    "collapse_timer": "48:12:33",
+    "shi": 2.3068,
+    "health_percent": 68.4,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
             "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Trade barriers and port congestion"
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "High sovereign debt and currency controls"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "High sovereign debt and sanctions"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Trade barriers and banking sector collapse"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade facilitation"
+            "protocol": "Anti-corruption and trade facilitation"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability and innovation"
+            "protocol": "Financial stability and innovation hub"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain public services"
+            "protocol": "Digital governance and e-residency reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR HYPER-INFLATION | ALERT: KARACHI FLAGGED AS HIGH-IMPACT INSTABILITY ZONE. HYPER-INFLATION TIMER ACTIVE. BOTTLENECKS DETECTED IN ENERGY, TRADE, AND DEBT SECTORS. STABLE NODES: SINGAPORE, ZURICH, TALLINN.",
-    "last_updated": "2026-12-10 21:08:31",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | LAGOS PORT CONGESTION WORSENING; FUEL SUBSIDY REMOVAL TRIGGERING TRANSPORT COST SPIKES; INFORMAL SECTOR LIQUIDITY TIGHTENING.",
+    "last_updated": "2026-12-11 10:54:02",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.82,
         "F": 0.91,
         "T": 1.05,
-        "B": 2.3,
-        "C": 1.15
+        "B": 0.67,
+        "C": 0.73
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2615,
+        "kama_compression_ratio": 0.316,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
