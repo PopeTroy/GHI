@@ -1,52 +1,52 @@
 {
-    "shi": 2.3068,
-    "health_percent": 68.4,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
+    "shi": 1.27084,
+    "health_percent": 78.45,
+    "location": "SINGAPORE, SINGAPORE",
+    "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "loc": "Suez Canal, Egypt",
+            "deviation": "Maritime trade barrier and energy chokepoint"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and currency controls"
+            "loc": "Frankfurt, Germany",
+            "deviation": "Energy grid dependency and industrial bottleneck"
         },
         {
-            "loc": "Beirut, Lebanon",
-            "deviation": "Trade barriers and banking sector collapse"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Sovereign debt stress and port infrastructure deficit"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and trade facilitation"
-        },
-        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability and innovation hub"
+            "protocol": "Anti-corruption and financial stability protocols"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "Digital governance and e-residency reforms"
+            "loc": "Helsinki, Finland",
+            "protocol": "Digital governance and policy reform"
+        },
+        {
+            "loc": "Austin, USA",
+            "protocol": "Innovation and technology sector growth"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | LAGOS PORT CONGESTION WORSENING; FUEL SUBSIDY REMOVAL TRIGGERING TRANSPORT COST SPIKES; INFORMAL SECTOR LIQUIDITY TIGHTENING.",
-    "last_updated": "2026-12-11 10:54:02",
+    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: SUPPLY CHAIN STRESS DETECTED AT SUEZ CANAL. PRIMARY HIGH IMPACT NODE SINGAPORE, SINGAPORE MAINTAINING SHI THRESHOLD. MONITOR GRID STABILITY IN FRANKFURT AND DEBT EXPOSURE IN LAGOS.",
+    "last_updated": "2026-12-12 03:55:47",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 0.91,
-        "T": 1.05,
-        "B": 0.67,
-        "C": 0.73
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.94,
+        "B": 1.3,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.316,
+        "kama_compression_ratio": 0.2155,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
