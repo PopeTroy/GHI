@@ -1,52 +1,52 @@
 {
-    "shi": 1.17634,
-    "health_percent": 73.45,
+    "shi": 0.45257,
+    "health_percent": 68.42,
     "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "48:12:30",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Port congestion and energy chokepoints"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "High sovereign debt and trade barriers"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Cairo, Egypt",
-            "deviation": "Currency devaluation and import restrictions"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and port congestion"
+        },
+        {
+            "loc": "Lagos, Nigeria",
+            "deviation": "High debt and infrastructure decay"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade hub and anti-corruption protocols"
+            "protocol": "Anti-corruption and digital trade facilitation"
         },
         {
-            "loc": "Munich, Germany",
-            "protocol": "Advanced manufacturing and innovation clusters"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and innovation policy reforms"
         },
         {
-            "loc": "Toronto, Canada",
-            "protocol": "Stable fiscal policy and green energy reforms"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial stability and regulatory transparency"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | ALERT: LAGOS PORT THROUGHPUT DOWN 12%; KARACHI DEBT SERVICING AT 68% OF REVENUE; CAIRO IMPORT LICENSES DELAYED. STABILITY INDEX TRENDING NEGATIVE.",
-    "last_updated": "2026-12-13 08:00:17",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS IDENTIFIED AS HIGH-IMPACT NODE; SUPPLY CHAIN BREAK RISK ESCALATING IN SOUTHEAST ASIA; SHI LEADERS DEPLOY PROTOCOL UPGRADES.",
+    "last_updated": "2026-12-13 23:42:13",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
+        "P": 1.25,
         "F": 0.92,
         "T": 1.1,
-        "B": 1.35,
-        "C": 0.78
+        "B": 2.3,
+        "C": 1.75
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2655,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
