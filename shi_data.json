@@ -1,52 +1,52 @@
 {
-    "shi": 0.45257,
-    "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
+    "shi": 0.431,
+    "health_percent": 54.6,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "118:45:22",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "deviation": "Energy chokepoints and port congestion"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and port congestion"
+            "loc": "Beirut, Lebanon",
+            "deviation": "High sovereign debt and banking sector paralysis"
         },
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "High debt and infrastructure decay"
+            "loc": "Khartoum, Sudan",
+            "deviation": "Trade barriers and infrastructure degradation"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade facilitation"
-        },
-        {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and innovation policy reforms"
+            "protocol": "Digital trade and anti-corruption frameworks"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability and regulatory transparency"
+            "protocol": "Financial innovation and regulatory stability"
+        },
+        {
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and policy automation"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS IDENTIFIED AS HIGH-IMPACT NODE; SUPPLY CHAIN BREAK RISK ESCALATING IN SOUTHEAST ASIA; SHI LEADERS DEPLOY PROTOCOL UPGRADES.",
-    "last_updated": "2026-12-13 23:42:13",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% AMID ENERGY RATIONING; BEIRUT CDS SPREADS WIDEN; TALLINN E-RESIDENCY APPLICATIONS SURGE 12% MOM.",
+    "last_updated": "2026-12-14 11:00:41",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.25,
-        "F": 0.92,
-        "T": 1.1,
-        "B": 2.3,
-        "C": 1.75
+        "P": 0.78,
+        "F": 1.05,
+        "T": 0.88,
+        "B": 2.15,
+        "C": 1.12
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "active_eye": "SHARINGAN_THREE_TOMOE",
+        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
+        "kama_compression_ratio": 0.454,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
