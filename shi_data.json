@@ -1,52 +1,52 @@
 {
-    "shi": 0.431,
-    "health_percent": 54.6,
-    "location": "KARACHI, PAKISTAN",
+    "shi": 1.27533,
+    "health_percent": 78.42,
+    "location": "ROTTERDAM, NETHERLANDS",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "118:45:22",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
+            "loc": "Suez Canal, Egypt",
+            "deviation": "Maritime chokepoint congestion"
+        },
+        {
+            "loc": "Frankfurt, Germany",
+            "deviation": "Energy grid instability"
+        },
+        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and port congestion"
-        },
-        {
-            "loc": "Beirut, Lebanon",
-            "deviation": "High sovereign debt and banking sector paralysis"
-        },
-        {
-            "loc": "Khartoum, Sudan",
-            "deviation": "Trade barriers and infrastructure degradation"
+            "deviation": "Sovereign debt distress"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Digital trade and anti-corruption frameworks"
-        },
-        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial innovation and regulatory stability"
+            "protocol": "Financial regulatory transparency"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and policy automation"
+            "loc": "Helsinki, Finland",
+            "protocol": "Digital governance innovation"
+        },
+        {
+            "loc": "Austin, USA",
+            "protocol": "Semiconductor supply chain resilience"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% AMID ENERGY RATIONING; BEIRUT CDS SPREADS WIDEN; TALLINN E-RESIDENCY APPLICATIONS SURGE 12% MOM.",
-    "last_updated": "2026-12-14 11:00:41",
+    "scroller_feed": "CRITICAL: ROTTERDAM, NETHERLANDS TARGETED FOR SUPPLY CHAIN BREAK | ALERT: BALTIC DRY INDEX VOLATILITY SPIKES AS SUEZ TRANSITS DELAY; EU ENERGY INTERCONNECTIONS STRESS-TESTED; IMF MONITORS EMERGING MARKET DEBT SERVICE COVERAGE.",
+    "last_updated": "2026-12-15 08:30:29",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
-        "F": 1.05,
-        "T": 0.88,
-        "B": 2.15,
-        "C": 1.12
+        "P": 0.87,
+        "F": 1.12,
+        "T": 0.95,
+        "B": 1.34,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "SHARINGAN_THREE_TOMOE",
-        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
-        "kama_compression_ratio": 0.454,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.2158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
