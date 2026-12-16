@@ -1,52 +1,52 @@
 {
-    "shi": 0.52745,
-    "health_percent": 78.42,
-    "location": "HO CHI MINH CITY, VIETNAM",
+    "shi": 0.51168,
+    "health_percent": 72.35,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:33:12",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "deviation": "Port congestion and customs delays"
         },
         {
             "loc": "Lagos, Nigeria",
-            "deviation": "Trade barriers and port congestion"
+            "deviation": "Energy grid instability and fuel shortages"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and currency controls"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and currency controls"
         }
     ],
     "high_shi": [
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "Digital governance and anti-corruption"
+            "loc": "Singapore, Singapore",
+            "protocol": "Digital customs automation and anti-corruption framework"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial innovation and regulatory stability"
+            "protocol": "Financial regulatory innovation and debt sustainability"
         },
         {
-            "loc": "Shenzhen, China",
-            "protocol": "Hardware acceleration and supply chain integration"
+            "loc": "Helsinki, Finland",
+            "protocol": "Green energy transition and public sector transparency"
         }
     ],
-    "scroller_feed": "CRITICAL: HO CHI MINH CITY, VIETNAM TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: SHI RISING IN BALTIC CORRIDOR; WATCH KARACHI GRID STRESS AT 04:00 UTC. PROTOCOL DEPLOYMENT IN TALLINN SHOWS +12% P-INDEX.",
-    "last_updated": "2026-12-16 03:54:16",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% | LAGOS GRID FREQUENCY AT 48.2HZ | YANGON KYAT VOLATILITY INDEX SPIKES TO 12.4 | SINGAPORE SHI INDEX HOLDS AT 94.1 | ZURICH DEBT-TO-GDP STABILIZES AT 41.2% | HELSINKI INNOVATION GRANT DISBURSEMENT UP 18%",
+    "last_updated": "2026-12-16 15:02:47",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.87,
-        "F": 1.12,
-        "T": 0.95,
-        "B": 2.34,
-        "C": 1.08
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.91,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2158,
+        "kama_compression_ratio": 0.2765,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
