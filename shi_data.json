@@ -1,52 +1,52 @@
 {
-    "shi": 0.51168,
-    "health_percent": 72.35,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "SUPPLY CHAIN BREAK",
+    "shi": 0.52448,
+    "health_percent": 58.3,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "GRID COLLAPSE",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and customs delays"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid instability and fuel shortages"
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "Trade barriers and high sovereign debt"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and currency controls"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Banking sector collapse and currency devaluation"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital customs automation and anti-corruption framework"
+            "protocol": "Anti-corruption and trade facilitation protocols"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory innovation and debt sustainability"
+            "protocol": "Financial innovation and regulatory stability"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Green energy transition and public sector transparency"
+            "loc": "Tallinn, Estonia",
+            "protocol": "Digital governance and e-residency protocols"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% | LAGOS GRID FREQUENCY AT 48.2HZ | YANGON KYAT VOLATILITY INDEX SPIKES TO 12.4 | SINGAPORE SHI INDEX HOLDS AT 94.1 | ZURICH DEBT-TO-GDP STABILIZES AT 41.2% | HELSINKI INNOVATION GRANT DISBURSEMENT UP 18%",
-    "last_updated": "2026-12-16 15:02:47",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR GRID COLLAPSE | ALERT: LAGOS IDENTIFIED AS HIGH-IMPACT NODE; GRID INSTABILITY AND PORT CONGESTION THREATEN REGIONAL SUPPLY CHAINS. MONITOR BOTTLENECK ESCALATION IN KARACHI, BUENOS AIRES, AND BEIRUT.",
+    "last_updated": "2026-12-16 22:35:47",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
+        "P": 0.87,
         "F": 1.15,
-        "T": 0.91,
-        "B": 2.3,
-        "C": 1.05
+        "T": 0.92,
+        "B": 2.34,
+        "C": 1.08
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2765,
+        "active_eye": "SHARINGAN_THREE_TOMOE",
+        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
+        "kama_compression_ratio": 0.417,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
