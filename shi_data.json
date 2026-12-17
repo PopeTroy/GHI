@@ -1,52 +1,52 @@
 {
-    "shi": 1.27084,
-    "health_percent": 78.45,
-    "location": "SINGAPORE, SINGAPORE",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "shi": 1.21338,
+    "health_percent": 72.4,
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Los Angeles, USA",
-            "deviation": "Severe port congestion and trade barriers"
-        },
-        {
-            "loc": "Alexandria, Egypt",
-            "deviation": "Suez Canal energy chokepoint risk"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "High sovereign debt and currency instability"
+            "deviation": "Energy chokepoint and port trade barriers"
+        },
+        {
+            "loc": "Lagos, Nigeria",
+            "deviation": "High debt and infrastructure decay"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and political instability"
         }
     ],
     "high_shi": [
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory reform and anti-corruption"
+            "loc": "Singapore, Singapore",
+            "protocol": "Anti-corruption and digital trade innovation"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Digital innovation and green energy policy"
+            "loc": "Munich, Germany",
+            "protocol": "Industrial policy reform and energy grid stability"
         },
         {
-            "loc": "Sydney, Australia",
-            "protocol": "Infrastructure modernization and trade facilitation"
+            "loc": "Toronto, Canada",
+            "protocol": "Fiscal transparency and innovation hub development"
         }
     ],
-    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GLOBAL ALERT: SUPPLY CHAIN STRESS DETECTED AT KEY MARITIME CHOKEPOINTS. GHI ENGINE RECOMMENDS IMMEDIATE PROTOCOL DEPLOYMENT IN SINGAPORE TO STABILIZE REGIONAL TRADE FLOWS BEFORE TIMER EXPIRATION.",
-    "last_updated": "2026-12-17 02:47:32",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR CIVIL UNREST | GHI ALERT: KARACHI GRID STRESS AT 89%; LAGOS DEBT SERVICING EXCEEDS 60% REVENUE; SINGAPORE SHI HITS 94.2. MONITORING 3 BOTTLENECK NODES FOR CASCADE RISK.",
+    "last_updated": "2026-12-17 08:57:01",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 1.12,
-        "T": 0.94,
-        "B": 1.3,
-        "C": 0.78
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.91,
+        "B": 1.34,
+        "C": 0.76
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "kama_compression_ratio": 0.276,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
