@@ -1,52 +1,52 @@
 {
-    "shi": 1.27533,
-    "health_percent": 76.85,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "48:32:10",
+    "shi": 1.07066,
+    "health_percent": 72.4,
+    "location": "SINGAPORE, SINGAPORE",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
+            "loc": "Suez, Egypt",
+            "deviation": "Canal transit restrictions and geopolitical tension"
+        },
+        {
+            "loc": "Frankfurt, Germany",
+            "deviation": "Energy grid chokepoint and high industrial debt"
+        },
+        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
-        },
-        {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and import controls"
-        },
-        {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and civil unrest"
+            "deviation": "Port congestion and sovereign debt distress"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade protocols"
-        },
-        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory reforms and innovation"
+            "protocol": "Anti-corruption transparency and financial regulation"
         },
         {
             "loc": "Helsinki, Finland",
-            "protocol": "Education innovation and green energy policy"
+            "protocol": "Digital governance and renewable energy integration"
+        },
+        {
+            "loc": "Vancouver, Canada",
+            "protocol": "Trade facilitation and supply chain diversification"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | GHI ALERT: LAGOS PORT CONGESTION HITS 18-DAY BACKLOG; ENERGY GRID FREQUENCY UNSTABLE AT 48.2HZ.",
-    "last_updated": "2026-12-17 15:41:22",
+    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GHI STABILITY AT 72.4%. PRIMARY HIGH-IMPACT NODE SINGAPORE, SINGAPORE FACES SUPPLY CHAIN BREAK RISK IN 48:33:12. BOTTLENECKS DETECTED IN SUEZ, FRANKFURT, AND KARACHI. STABLE PROTOCOLS ACTIVE IN ZURICH, HELSINKI, AND VANCOUVER.",
+    "last_updated": "2026-12-17 19:59:44",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.87,
+        "P": 0.85,
         "F": 1.12,
-        "T": 0.95,
-        "B": 1.34,
-        "C": 0.78
+        "T": 0.97,
+        "B": 1.35,
+        "C": 0.92
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2315,
+        "kama_compression_ratio": 0.276,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
