@@ -1,52 +1,52 @@
 {
-    "shi": 0.48209,
-    "health_percent": 73.85,
+    "shi": 1.26022,
+    "health_percent": 68.45,
     "location": "KARACHI, PAKISTAN",
     "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:32:18",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint and circular debt"
+            "deviation": "Energy chokepoint: circular debt and grid instability"
         },
         {
-            "loc": "Lima, Peru",
-            "deviation": "Trade barrier and port congestion"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barrier: port sanctions and logistics disruption"
         },
         {
-            "loc": "Khartoum, Sudan",
-            "deviation": "High debt and civil unrest"
+            "loc": "Lagos, Nigeria",
+            "deviation": "High debt: sovereign debt servicing crowding out infrastructure"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and trade facilitation"
+            "protocol": "Anti-corruption and digital trade facilitation"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial innovation and regulatory stability"
+            "protocol": "Financial regulatory resilience and innovation hub"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "Digital governance and e-residency"
+            "protocol": "E-governance and blockchain public administration"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 94% CAPACITY | LIMA PORT QUEUE EXCEEDS 72 HOURS | KHARTOUM DEBT SERVICING SUSPENDED | SINGAPORE SHI INDEX HITS 98.2 | ZURICH FINTECH CORRIDOR EXPANDS | TALLINN DIGITAL ID ADOPTION REACHES 91%",
-    "last_updated": "2026-12-18 02:40:02",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 94% | YANGON PORT QUEUE 12 DAYS | LAGOS DEBT YIELD SPIKES TO 18% | SINGAPORE SHI INDEX 98.2 | ZURICH PROTOCOL UPGRADE DEPLOYED | TALLINN E-RESIDENCY SURGE +23%",
+    "last_updated": "2026-12-18 08:49:34",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.25,
-        "F": 0.98,
-        "T": 1.1,
-        "B": 2.3,
-        "C": 1.75
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.97,
+        "B": 1.34,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2615,
+        "kama_compression_ratio": 0.3155,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
