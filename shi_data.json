@@ -1,52 +1,52 @@
 {
-    "shi": 0.52855,
-    "health_percent": 52.85,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "72:14:05",
+    "shi": 0.52745,
+    "health_percent": 78.42,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "GRID COLLAPSE",
+    "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
-        },
-        {
             "loc": "Lagos, Nigeria",
-            "deviation": "Trade barriers and port congestion"
+            "deviation": "Energy grid instability and fuel subsidy removal"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "High debt and civil unrest"
+            "loc": "Karachi, Pakistan",
+            "deviation": "External debt servicing and import restrictions"
+        },
+        {
+            "loc": "Cairo, Egypt",
+            "deviation": "Currency devaluation and Suez transit delays"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade protocols"
-        },
-        {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability and innovation hubs"
+            "protocol": "Digital trade documentation and anti-corruption automation"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and policy reforms"
+            "protocol": "E-governance and blockchain-based public registries"
+        },
+        {
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone tax reforms and logistics innovation"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR CIVIL UNREST | GHI ALERT: KARACHI FLAGGED AS PRIMARY HIGH-IMPACT NODE. CIVIL UNREST TIMER ACTIVE. BOTTLENECKS DETECTED IN ENERGY, TRADE, AND DEBT SECTORS. STABLE SHI NODES: SINGAPORE, ZURICH, TALLINN.",
-    "last_updated": "2026-12-19 02:31:46",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR GRID COLLAPSE | GHI ALERT: LAGOS GRID STRESS AT 89%; PROTOCOL DEPLOYMENT IN TALLINN REDUCES CLEARANCE TIME BY 40%; MONITOR KARACHI DEBT NODE.",
+    "last_updated": "2026-12-19 08:29:33",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.94,
-        "B": 2.3,
-        "C": 1.05
+        "P": 0.87,
+        "F": 1.12,
+        "T": 0.95,
+        "B": 2.34,
+        "C": 1.08
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "SHARINGAN_THREE_TOMOE",
-        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
-        "kama_compression_ratio": 0.4715,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.2158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
