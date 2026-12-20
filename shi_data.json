@@ -1,44 +1,44 @@
 {
-    "shi": 0.49207,
-    "health_percent": 67.4,
+    "shi": 0.55062,
+    "health_percent": 68.42,
     "location": "LAGOS, NIGERIA",
-    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_type": "CIVIL UNREST",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Mombasa, Kenya",
-            "deviation": "Port congestion and customs delays"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Severe energy chokepoints and grid instability"
         },
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "deviation": "High sovereign debt and trade barriers"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and infrastructure decay"
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Port congestion and supply chain bottlenecks"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption digital governance and trade facilitation"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance innovation and blockchain land registry"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulatory innovation and debt sustainability"
         },
         {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reforms and trade logistics hub"
+            "loc": "Helsinki, Finland",
+            "protocol": "Green energy transition and public sector efficiency"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE DETECTS CRITICAL SUPPLY CHAIN FRAGILITY IN EMERGING MARKETS; HIGH-SHI NODES MAINTAIN RESILIENCE THROUGH PROTOCOL-DRIVEN STABILITY WHILE BOTTLENECK CITIES APPROACH DEVIATION THRESHOLDS.",
-    "last_updated": "2026-12-20 04:53:23",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | ALERT: LAGOS GRID STRESS AT 89% CAPACITY; MONITOR CIVIL UNREST INDICATORS IN KARACHI; JAKARTA PORT DELAYS EXCEED 72 HOURS.",
+    "last_updated": "2026-12-20 10:32:24",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
-        "F": 1.15,
-        "T": 0.92,
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.97,
         "B": 2.3,
         "C": 1.05
     },
@@ -46,7 +46,7 @@
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.326,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
