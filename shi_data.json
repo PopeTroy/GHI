@@ -1,52 +1,52 @@
 {
-    "shi": 0.55062,
-    "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
+    "shi": 1.27225,
+    "health_percent": 34.75,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "48:12:30",
+    "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Severe energy chokepoints and grid instability"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "High sovereign debt and trade barriers"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Jakarta, Indonesia",
-            "deviation": "Port congestion and supply chain bottlenecks"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Banking sector collapse and currency devaluation"
+        },
+        {
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "Trade barriers and capital controls"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption digital governance and trade facilitation"
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory innovation and debt sustainability"
+            "protocol": "Financial stability and innovation hubs"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Green energy transition and public sector efficiency"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and policy reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | ALERT: LAGOS GRID STRESS AT 89% CAPACITY; MONITOR CIVIL UNREST INDICATORS IN KARACHI; JAKARTA PORT DELAYS EXCEED 72 HOURS.",
-    "last_updated": "2026-12-20 10:32:24",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR CIVIL UNREST | ALERT: GHI INSTABILITY DETECTED IN SOUTH ASIAN CORRIDOR. SHI DEGRADATION ACCELERATING. MONITOR CURRENCY SWAPS AND GRID LOAD THRESHOLDS.",
+    "last_updated": "2026-12-20 15:48:29",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
         "F": 1.12,
         "T": 0.97,
-        "B": 2.3,
-        "C": 1.05
+        "B": 1.34,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
+        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
+        "kama_compression_ratio": 0.6525,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
