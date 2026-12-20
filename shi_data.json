@@ -1,52 +1,52 @@
 {
-    "shi": 1.27225,
-    "health_percent": 73.45,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "GRID COLLAPSE",
+    "shi": 0.49207,
+    "health_percent": 67.4,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
+            "loc": "Mombasa, Kenya",
+            "deviation": "Port congestion and customs delays"
+        },
+        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt and aging grid infrastructure causing 12-hour load shedding"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
             "loc": "Yangon, Myanmar",
-            "deviation": "Trade barrier: port sanctions and customs delays increasing import lead times by 40%"
-        },
-        {
-            "loc": "Lima, Peru",
-            "deviation": "High debt: municipal debt service consuming 35% of annual revenue, stalling infrastructure"
+            "deviation": "Trade barriers and infrastructure decay"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption digital governance and trade facilitation hub"
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "Policy reform: e-residency and blockchain-based public registries"
+            "protocol": "E-governance innovation and blockchain land registry"
         },
         {
             "loc": "Dubai, UAE",
-            "protocol": "Innovation: free zone economic diversification and smart logistics corridors"
+            "protocol": "Free zone policy reforms and trade logistics hub"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD SHEDDING HITS 12 HOURS DAILY | YANGON PORT DELAYS SPIKE TO 14 DAYS | LIMA DEBT SERVICE AT 35% OF REVENUE | SINGAPORE SHI INDEX HOLDS AT 94.2 | TALLINN E-GOV UPTIME 99.98% | DUBAI FREE ZONE FDI UP 18% YOY",
-    "last_updated": "2026-12-19 21:44:53",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE DETECTS CRITICAL SUPPLY CHAIN FRAGILITY IN EMERGING MARKETS; HIGH-SHI NODES MAINTAIN RESILIENCE THROUGH PROTOCOL-DRIVEN STABILITY WHILE BOTTLENECK CITIES APPROACH DEVIATION THRESHOLDS.",
+    "last_updated": "2026-12-20 04:53:23",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 1.12,
-        "T": 0.97,
-        "B": 1.34,
-        "C": 0.78
+        "P": 0.78,
+        "F": 1.15,
+        "T": 0.92,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2655,
+        "kama_compression_ratio": 0.326,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
