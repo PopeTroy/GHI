@@ -1,52 +1,52 @@
 {
-    "shi": 2.44317,
-    "health_percent": 67.4,
+    "shi": 0.51168,
+    "health_percent": 68.42,
     "location": "LAGOS, NIGERIA",
     "collapse_type": "CIVIL UNREST",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
+            "loc": "Lagos, Nigeria",
+            "deviation": "Severe port congestion and customs delays"
+        },
+        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "deviation": "Circular debt in energy sector causing blackouts"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "Trade barriers and high sovereign debt"
-        },
-        {
-            "loc": "Beirut, Lebanon",
-            "deviation": "Banking sector collapse and currency devaluation"
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Land subsidence disrupting supply routes"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade protocols"
+            "protocol": "Automated customs clearance and blockchain trade ledger"
         },
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability and innovation"
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone tax incentives and digital licensing hub"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Education reform and green energy transition"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-residency and 100% digital government services"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | LAGOS PORT CONGESTION WORSENING; INFLATION INDICATORS SPIKING; GRID INSTABILITY REPORTED IN NORTHERN SUBSTATIONS.",
-    "last_updated": "2026-12-21 07:54:56",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | ALERT: LAGOS IDENTIFIED AS HIGH-IMPACT NODE. CIVIL UNREST TIMER ACTIVE. BOTTLENECKS DETECTED IN PORT, ENERGY, AND LOGISTICS. STABLE NODES: SINGAPORE, DUBAI, TALLINN.",
+    "last_updated": "2026-12-21 23:48:33",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 0.92,
-        "T": 1.1,
-        "B": 0.65,
-        "C": 0.78
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.91,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.326,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
