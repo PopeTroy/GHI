@@ -1,52 +1,52 @@
 {
-    "shi": 1.27225,
-    "health_percent": 72.35,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "shi": 2.44317,
+    "health_percent": 67.4,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and energy chokepoints"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Lima, Peru",
-            "deviation": "High sovereign debt and trade barriers"
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "Trade barriers and high sovereign debt"
         },
         {
-            "loc": "Khartoum, Sudan",
-            "deviation": "Civil unrest disrupting logistics corridors"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Banking sector collapse and currency devaluation"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Debt-to-GDP sustainability framework and innovation grants"
+            "protocol": "Financial regulatory stability and innovation"
         },
         {
             "loc": "Helsinki, Finland",
-            "protocol": "Grid resilience investment and e-governance reforms"
+            "protocol": "Education reform and green energy transition"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: PRIMARY HIGH-IMPACT NODE KARACHI APPROACHING SUPPLY CHAIN BREAK THRESHOLD. STABLE SHI NODES HOLDING PROTOCOL INTEGRITY. BOTTLENECK SEVERITY INDEX ELEVATED ACROSS EMERGING MARKETS.",
-    "last_updated": "2026-12-20 22:51:03",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | LAGOS PORT CONGESTION WORSENING; INFLATION INDICATORS SPIKING; GRID INSTABILITY REPORTED IN NORTHERN SUBSTATIONS.",
+    "last_updated": "2026-12-21 07:54:56",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
-        "F": 1.12,
-        "T": 0.97,
-        "B": 1.34,
+        "F": 0.92,
+        "T": 1.1,
+        "B": 0.65,
         "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2765,
+        "kama_compression_ratio": 0.326,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
