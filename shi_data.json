@@ -1,52 +1,52 @@
 {
-    "shi": 2.44317,
-    "health_percent": 73.45,
-    "location": "DUBAI, UAE",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:30:12",
+    "shi": 0.55062,
+    "health_percent": 68.42,
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoints and circular debt"
+            "deviation": "Port congestion and energy chokepoints"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and currency controls"
+            "loc": "Lagos, Nigeria",
+            "deviation": "High debt servicing and trade barriers"
         },
         {
             "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and infrastructure decay"
+            "deviation": "Infrastructure decay and political instability"
         }
     ],
     "high_shi": [
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability and anti-corruption"
+            "loc": "Singapore, Singapore",
+            "protocol": "Anti-corruption and digital trade innovation"
         },
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Trade facilitation and innovation hub"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulatory reform and stability"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "Digital governance and e-residency reforms"
+            "protocol": "E-governance and blockchain public services"
         }
     ],
-    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR GRID COLLAPSE | GLOBAL ALERT: ENERGY GRID INSTABILITY DETECTED IN SOUTH ASIA; CURRENCY VOLATILITY SPIKES IN EMERGING MARKETS; DIGITAL TRADE CORRIDORS EXPANDING IN BALTIC REGION.",
-    "last_updated": "2026-12-22 18:55:37",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR CIVIL UNREST | ALERT: KARACHI, PAKISTAN IDENTIFIED AS PRIMARY HIGH-IMPACT NODE. CIVIL UNREST RISK ESCALATING. SUPPLY CHAIN REROUTING RECOMMENDED VIA SINGAPORE AND TALLINN CORRIDORS.",
+    "last_updated": "2026-12-22 23:39:47",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
-        "F": 0.92,
-        "T": 1.1,
-        "B": 0.65,
-        "C": 0.78
+        "F": 1.12,
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2655,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
