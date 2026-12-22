@@ -1,52 +1,52 @@
 {
-    "shi": 1.18227,
-    "health_percent": 67.4,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "48:12:33",
+    "shi": 2.44317,
+    "health_percent": 73.45,
+    "location": "DUBAI, UAE",
+    "collapse_type": "GRID COLLAPSE",
+    "collapse_timer": "48:30:12",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Severe port congestion and customs delays"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Circular debt in energy sector causing blackouts"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Cairo, Egypt",
-            "deviation": "Currency devaluation and import licensing barriers"
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "High sovereign debt and currency controls"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and infrastructure decay"
         }
     ],
     "high_shi": [
         {
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulatory stability and anti-corruption"
+        },
+        {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade documentation and anti-corruption automation"
+            "protocol": "Trade facilitation and innovation hub"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-residency and blockchain-based public registries"
-        },
-        {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone tax incentives and smart logistics hubs"
+            "protocol": "Digital governance and e-residency reforms"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | GHI ALERT: LAGOS BOTTLENECK INDEX RISING; ENERGY CHOKEPOINTS DETECTED IN KARACHI; CURRENCY INSTABILITY IN CAIRO. STABLE CORRIDORS: SINGAPORE, TALLINN, DUBAI. MONITOR COLLAPSE TIMER.",
-    "last_updated": "2026-12-22 04:24:54",
+    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR GRID COLLAPSE | GLOBAL ALERT: ENERGY GRID INSTABILITY DETECTED IN SOUTH ASIA; CURRENCY VOLATILITY SPIKES IN EMERGING MARKETS; DIGITAL TRADE CORRIDORS EXPANDING IN BALTIC REGION.",
+    "last_updated": "2026-12-22 18:55:37",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.91,
-        "B": 1.34,
+        "P": 0.85,
+        "F": 0.92,
+        "T": 1.1,
+        "B": 0.65,
         "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.326,
+        "kama_compression_ratio": 0.2655,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
