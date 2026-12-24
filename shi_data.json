@@ -1,52 +1,52 @@
 {
-    "shi": 2.48142,
-    "health_percent": 78.45,
-    "location": "SINGAPORE, SINGAPORE",
+    "shi": 1.21338,
+    "health_percent": 67.4,
+    "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Suez Canal, Egypt",
-            "deviation": "Maritime chokepoint congestion"
+            "loc": "Apapa Port, Nigeria",
+            "deviation": "Severe trade barrier and customs backlog"
         },
         {
-            "loc": "Frankfurt, Germany",
-            "deviation": "Energy grid instability"
+            "loc": "Kano, Nigeria",
+            "deviation": "Energy chokepoint and grid instability"
         },
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Sovereign debt distress"
+            "loc": "Port Harcourt, Nigeria",
+            "deviation": "High sovereign debt servicing pressure"
         }
     ],
     "high_shi": [
         {
+            "loc": "Singapore, Singapore",
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+        },
+        {
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance innovation and blockchain public registries"
+        },
+        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability"
-        },
-        {
-            "loc": "Helsinki, Finland",
-            "protocol": "Digital governance innovation"
-        },
-        {
-            "loc": "Austin, USA",
-            "protocol": "Tech sector anti-corruption reforms"
+            "protocol": "Financial regulatory sandbox and innovation hub"
         }
     ],
-    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | GHI LOGIC ENGINE SCANNING GLOBAL TRADE CORRIDORS FOR STABILITY DEVIATIONS AND PROTOCOL ALIGNMENT.",
-    "last_updated": "2026-12-24 02:46:14",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS PORT THROUGHPUT DOWN 34%; GRID FREQUENCY DEVIATIONS DETECTED IN KANO; DEBT-TO-GDP RATIO APPROACHING CRITICAL THRESHOLD IN PORT HARCOURT. STABLE CORRIDORS: SINGAPORE-TALLINN-ZURICH PROTOCOL SYNC ACTIVE.",
+    "last_updated": "2026-12-24 09:30:09",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.12,
-        "F": 0.98,
-        "T": 1.05,
-        "B": 0.76,
-        "C": 0.88
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.91,
+        "B": 1.34,
+        "C": 0.76
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "kama_compression_ratio": 0.326,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
