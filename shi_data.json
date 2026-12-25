@@ -1,46 +1,46 @@
 {
-    "shi": 1.02512,
+    "shi": 0.39873,
     "health_percent": 68.42,
     "location": "LAGOS, NIGERIA",
-    "collapse_type": "CIVIL UNREST",
-    "collapse_timer": "48:12:30",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Port congestion and customs delays"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy grid chokepoints and circular debt"
+            "deviation": "Energy chokepoint and circular debt"
         },
         {
             "loc": "Cairo, Egypt",
-            "deviation": "High sovereign debt and import restrictions"
+            "deviation": "High sovereign debt and currency devaluation"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and civil unrest"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption and digital trade innovation"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance policy reforms and blockchain business registration"
+            "protocol": "E-governance and policy reforms"
         },
         {
             "loc": "Dubai, UAE",
-            "protocol": "Free zone innovation hubs and trade barrier reduction"
+            "protocol": "Free trade zones and logistics innovation"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | GHI ALERT: LAGOS IDENTIFIED AS HIGH-IMPACT NODE; CIVIL UNREST TIMER ACTIVE. MONITOR PORT BOTTLENECKS IN KARACHI AND DEBT STRESS IN CAIRO. STABLE PROTOCOLS OBSERVED IN SINGAPORE, TALLINN, AND DUBAI.",
-    "last_updated": "2026-12-25 08:18:01",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS CORRIDOR SHOWS HIGH IMPACT POTENTIAL AMID REGIONAL SUPPLY CHAIN STRESS. MONITOR ENERGY AND DEBT NODES.",
+    "last_updated": "2026-12-25 15:50:59",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
+        "P": 0.85,
         "F": 1.12,
-        "T": 0.95,
-        "B": 1.34,
-        "C": 0.87
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.45
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
