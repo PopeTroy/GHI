@@ -1,52 +1,52 @@
 {
-    "shi": 0.39873,
-    "health_percent": 68.42,
+    "shi": 2.44317,
+    "health_percent": 78.45,
     "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint and circular debt"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Severe port congestion and customs clearance backlog"
         },
         {
-            "loc": "Cairo, Egypt",
-            "deviation": "High sovereign debt and currency devaluation"
+            "loc": "Karachi, Pakistan",
+            "deviation": "Energy grid instability and circular debt chokepoint"
         },
         {
             "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and civil unrest"
+            "deviation": "Trade barriers and restricted banking access"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade innovation"
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and policy reforms"
+            "protocol": "E-governance reforms and blockchain land registry"
         },
         {
             "loc": "Dubai, UAE",
-            "protocol": "Free trade zones and logistics innovation"
+            "protocol": "Free trade zone innovation and renewable energy integration"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS CORRIDOR SHOWS HIGH IMPACT POTENTIAL AMID REGIONAL SUPPLY CHAIN STRESS. MONITOR ENERGY AND DEBT NODES.",
-    "last_updated": "2026-12-25 15:50:59",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS PORT THROUGHPUT DOWN 34%; KARACHI GRID FREQUENCY UNSTABLE; SINGAPORE SHI INDEX AT 94.2; TALLINN PROTOCOL ADOPTION RISING; DUBAI FREE ZONE FDI UP 12%.",
+    "last_updated": "2026-12-25 20:57:21",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
-        "F": 1.12,
-        "T": 0.97,
-        "B": 2.3,
-        "C": 1.45
+        "F": 0.92,
+        "T": 1.1,
+        "B": 0.65,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3158,
+        "kama_compression_ratio": 0.2155,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
