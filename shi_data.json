@@ -1,52 +1,52 @@
 {
-    "shi": 0.39496,
-    "health_percent": 42.7,
+    "shi": 0.3449,
+    "health_percent": 38.72,
     "location": "KARACHI, PAKISTAN",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:12:33",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt and grid instability"
+            "deviation": "Port congestion and customs delays"
         },
         {
-            "loc": "Beirut, Lebanon",
-            "deviation": "Hyper-inflation and banking sector freeze"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Energy grid chokepoint and fuel scarcity"
         },
         {
-            "loc": "Khartoum, Sudan",
-            "deviation": "Civil unrest and trade blockade"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and border closure"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade protocols"
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+        },
+        {
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone policy reform and innovation hub incentives"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and innovation stack"
-        },
-        {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial stability and policy reform"
+            "protocol": "E-governance integration and blockchain public registries"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: EMERGING MARKET VOLATILITY SPIKING; SOVEREIGN DEBT YIELDS RISING; ENERGY SUBSIDIES UNDER SEVERE PRESSURE; MONITOR GRID CAPACITY AND CURRENCY RESERVES.",
-    "last_updated": "2026-12-26 00:59:37",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI, PAKISTAN IDENTIFIED AS HIGH-IMPACT INSTABILITY NODE. SUPPLY CHAIN BREAK PROJECTED WITHIN 48:32:10. BOTTLENECKS DETECTED AT KARACHI, LAGOS, AND YANGON. STABLE PROTOCOLS ACTIVE IN SINGAPORE, DUBAI, AND TALLINN.",
+    "last_updated": "2026-12-26 07:08:54",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.97,
-        "B": 2.3,
-        "C": 1.45
+        "P": 0.78,
+        "F": 1.12,
+        "T": 0.95,
+        "B": 1.65,
+        "C": 2.1
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
         "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
-        "kama_compression_ratio": 0.573,
+        "kama_compression_ratio": 0.6128,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
