@@ -1,52 +1,52 @@
 {
-    "shi": 0.3449,
-    "health_percent": 38.72,
-    "location": "KARACHI, PAKISTAN",
+    "shi": 0.55062,
+    "health_percent": 67.42,
+    "location": "HO CHI MINH CITY, VIETNAM",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "142:30:15",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and customs delays"
+            "deviation": "Energy chokepoints and circular debt"
+        },
+        {
+            "loc": "Lima, Peru",
+            "deviation": "Trade barriers and port congestion"
         },
         {
             "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid chokepoint and fuel scarcity"
-        },
-        {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and border closure"
+            "deviation": "High debt service and infrastructure gaps"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
-        },
-        {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reform and innovation hub incentives"
-        },
-        {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance integration and blockchain public registries"
+            "protocol": "Digital governance and anti-corruption"
+        },
+        {
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial innovation and regulatory stability"
+        },
+        {
+            "loc": "Seoul, South Korea",
+            "protocol": "R&D investment and tech infrastructure"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI, PAKISTAN IDENTIFIED AS HIGH-IMPACT INSTABILITY NODE. SUPPLY CHAIN BREAK PROJECTED WITHIN 48:32:10. BOTTLENECKS DETECTED AT KARACHI, LAGOS, AND YANGON. STABLE PROTOCOLS ACTIVE IN SINGAPORE, DUBAI, AND TALLINN.",
-    "last_updated": "2026-12-26 07:08:54",
+    "scroller_feed": "CRITICAL: HO CHI MINH CITY, VIETNAM TARGETED FOR SUPPLY CHAIN BREAK | GHI LOGIC ENGINE ACTIVE: MONITORING 47 NODES. HEALTH AT 67.42%. PRIMARY HIGH IMPACT: HO CHI MINH CITY, VIETNAM. BOTTLENECKS DETECTED IN KARACHI, LIMA, LAGOS. STABLE SHI NODES: TALLINN, ZURICH, SEOUL. COLLAPSE TIMER RUNNING.",
+    "last_updated": "2026-12-26 18:51:09",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
+        "P": 0.85,
         "F": 1.12,
-        "T": 0.95,
-        "B": 1.65,
-        "C": 2.1
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
-        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
-        "kama_compression_ratio": 0.6128,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.3258,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
