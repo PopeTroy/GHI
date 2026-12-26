@@ -1,52 +1,52 @@
 {
-    "shi": 2.44317,
-    "health_percent": 78.45,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "shi": 0.39496,
+    "health_percent": 42.7,
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "GRID COLLAPSE",
+    "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Severe port congestion and customs clearance backlog"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy grid instability and circular debt chokepoint"
+            "deviation": "Energy chokepoint: circular debt and grid instability"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and restricted banking access"
+            "loc": "Beirut, Lebanon",
+            "deviation": "Hyper-inflation and banking sector freeze"
+        },
+        {
+            "loc": "Khartoum, Sudan",
+            "deviation": "Civil unrest and trade blockade"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance reforms and blockchain land registry"
+            "protocol": "E-governance and innovation stack"
         },
         {
-            "loc": "Dubai, UAE",
-            "protocol": "Free trade zone innovation and renewable energy integration"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial stability and policy reform"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS PORT THROUGHPUT DOWN 34%; KARACHI GRID FREQUENCY UNSTABLE; SINGAPORE SHI INDEX AT 94.2; TALLINN PROTOCOL ADOPTION RISING; DUBAI FREE ZONE FDI UP 12%.",
-    "last_updated": "2026-12-25 20:57:21",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: EMERGING MARKET VOLATILITY SPIKING; SOVEREIGN DEBT YIELDS RISING; ENERGY SUBSIDIES UNDER SEVERE PRESSURE; MONITOR GRID CAPACITY AND CURRENCY RESERVES.",
+    "last_updated": "2026-12-26 00:59:37",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 0.92,
-        "T": 1.1,
-        "B": 0.65,
-        "C": 0.78
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.97,
+        "B": 2.3,
+        "C": 1.45
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
+        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
+        "kama_compression_ratio": 0.573,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
