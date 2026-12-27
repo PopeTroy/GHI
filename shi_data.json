@@ -1,39 +1,39 @@
 {
     "shi": 1.27225,
-    "health_percent": 72.45,
-    "location": "DUBAI, UAE",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:12:30",
+    "health_percent": 67.42,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint and circular debt"
-        },
-        {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Trade barriers and port congestion"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
             "loc": "Buenos Aires, Argentina",
-            "deviation": "High sovereign debt and currency controls"
+            "deviation": "High sovereign debt and import controls"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and civil unrest"
         }
     ],
     "high_shi": [
         {
+            "loc": "Singapore, Singapore",
+            "protocol": "Anti-corruption and trade facilitation"
+        },
+        {
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulation and innovation"
+        },
+        {
             "loc": "Helsinki, Finland",
-            "protocol": "Anti-corruption digital governance"
-        },
-        {
-            "loc": "Shenzhen, China",
-            "protocol": "Innovation and manufacturing automation"
-        },
-        {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-residency and blockchain public services"
+            "protocol": "Digital governance and education reform"
         }
     ],
-    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR GRID COLLAPSE | GHI ALERT: SHI INDEX FLUCTUATING IN EMERGING MARKETS; MONITOR GRID STABILITY IN SOUTHEAST ASIA AND DEBT SERVICING IN LATIN AMERICA.",
-    "last_updated": "2026-12-26 22:30:41",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: PORT CONGESTION IN LAGOS ESCALATES; REGIONAL GRAIN SHIPMENTS DELAYED. MONITOR CURRENCY VOLATILITY IN EMERGING MARKETS. GHI STABILITY INDEX FLUCTUATING.",
+    "last_updated": "2026-12-27 01:52:09",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
@@ -46,7 +46,7 @@
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2755,
+        "kama_compression_ratio": 0.3258,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
