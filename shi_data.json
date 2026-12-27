@@ -1,52 +1,52 @@
 {
-    "shi": 0.36359,
-    "health_percent": 54.76,
+    "shi": 1.27225,
+    "health_percent": 67.42,
     "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "48:12:33",
     "bottlenecks": [
         {
             "loc": "Karachi, Pakistan",
-            "deviation": "Severe port congestion and customs clearance backlog"
+            "deviation": "Port congestion and energy chokepoints"
         },
         {
             "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid instability causing industrial shutdowns"
+            "deviation": "High debt servicing and trade barriers"
         },
         {
             "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and restricted banking access"
+            "deviation": "Civil unrest and logistics disruption"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade documentation and automated anti-corruption screening"
+            "protocol": "Digital trade and anti-corruption protocols"
         },
         {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reforms and AI-driven logistics optimization"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial stability and innovation protocols"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance integration and blockchain public service delivery"
+            "protocol": "E-governance and policy reform protocols"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% | LAGOS GRID FREQUENCY FLUCTUATING BELOW 49HZ | TALLINN E-RESIDENCY APPLICATIONS UP 22% | GHI STABILITY INDEX HOLDING AT 54.76 | COLLAPSE TIMER ACTIVE: 48:32:10",
-    "last_updated": "2026-12-27 07:56:36",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE SCANNING GLOBAL NODES; ELEVATED DEVIATION DETECTED IN SOUTH ASIAN TRADE CORRIDOR.",
+    "last_updated": "2026-12-27 15:09:39",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.05,
-        "T": 0.91,
-        "B": 2.17,
-        "C": 1.43
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.97,
+        "B": 1.34,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "SHARINGAN_THREE_TOMOE",
-        "tailed_beast_chakra": "FOUR_TAILS_RESONANCE",
-        "kama_compression_ratio": 0.4524,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.3258,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
