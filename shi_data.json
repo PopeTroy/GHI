@@ -1,52 +1,52 @@
 {
-    "shi": 1.27225,
-    "health_percent": 73.45,
-    "location": "SHENZHEN, CHINA",
+    "shi": 0.27581,
+    "health_percent": 67.42,
+    "location": "DUBAI, UAE",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:33",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Suez Canal, Egypt",
-            "deviation": "Maritime trade barrier and energy chokepoint"
+            "loc": "Suez, Egypt",
+            "deviation": "Canal transit restrictions and geopolitical tension"
         },
         {
             "loc": "Frankfurt, Germany",
-            "deviation": "Grid instability and high debt exposure"
+            "deviation": "Energy grid chokepoint and high industrial debt"
         },
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and sovereign debt stress"
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Trade barriers and port congestion"
         }
     ],
     "high_shi": [
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "Digital governance and anti-corruption blockchain"
-        },
-        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory reform and fintech innovation"
+            "protocol": "Financial regulatory reform and anti-corruption transparency"
         },
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Trade policy reform and smart port automation"
+            "loc": "Helsinki, Finland",
+            "protocol": "Digital innovation and green energy policy integration"
+        },
+        {
+            "loc": "Austin, USA",
+            "protocol": "Semiconductor innovation and workforce development programs"
         }
     ],
-    "scroller_feed": "CRITICAL: SHENZHEN, CHINA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: ROUTING OPTIMIZATION DETECTED IN SOUTHEAST ASIA CORRIDOR. MONITOR SUEZ DEVIATION AND FRANKFURT ENERGY NODE. HEALTH STABLE AT 73.45%.",
-    "last_updated": "2026-12-28 11:07:47",
+    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE ACTIVE. MONITORING 47 ECONOMIC ZONES. BOTTLENECK PRESSURE RISING IN EURASIAN TRADE CORRIDORS. STABLE NODES SHOW +3.2% PROTOCOL EFFICIENCY GAIN.",
+    "last_updated": "2026-12-28 21:28:38",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.85,
-        "F": 1.12,
-        "T": 0.97,
-        "B": 1.34,
-        "C": 0.78
+        "P": 0.78,
+        "F": 1.05,
+        "T": 0.91,
+        "B": 2.33,
+        "C": 1.67
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2655,
+        "kama_compression_ratio": 0.3258,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
