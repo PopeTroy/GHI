@@ -1,52 +1,52 @@
 {
-    "shi": 0.50114,
-    "health_percent": 48.7,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "142:30:12",
+    "shi": 1.17634,
+    "health_percent": 67.42,
+    "location": "KARACHI, PAKISTAN",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Mombasa, Kenya",
-            "deviation": "Port congestion and trade barriers"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Circular debt and energy chokepoints"
+            "deviation": "Energy chokepoints and circular debt"
         },
         {
-            "loc": "Colombo, Sri Lanka",
-            "deviation": "Sovereign debt distress and import restrictions"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Trade barriers and port congestion"
+        },
+        {
+            "loc": "Buenos Aires, Argentina",
+            "deviation": "High sovereign debt and currency controls"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade facilitation and anti-corruption protocols"
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain land registry"
+            "loc": "Zurich, Switzerland",
+            "protocol": "Financial regulatory stability and innovation"
         },
         {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone innovation and logistics automation"
+            "loc": "Helsinki, Finland",
+            "protocol": "Policy reforms and green energy transition"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: PORT THROUGHPUT DOWN 34% IN MOMBASA; ENERGY RATIONING ANNOUNCED IN KARACHI; SOVEREIGN BOND YIELDS SPIKE IN COLOMBO.",
-    "last_updated": "2026-12-29 03:56:41",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR CIVIL UNREST | GHI LOGIC ENGINE SCANNING GLOBAL NODES; INSTABILITY DETECTED IN SOUTH ASIAN TRADE CORRIDOR WHILE NORTHERN EUROPEAN PROTOCOLS REMAIN RESILIENT.",
+    "last_updated": "2026-12-29 19:53:41",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.82,
-        "F": 1.15,
-        "T": 0.93,
-        "B": 2.4,
-        "C": 1.05
+        "P": 0.85,
+        "F": 0.92,
+        "T": 1.1,
+        "B": 1.35,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
-        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
-        "kama_compression_ratio": 0.513,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.3258,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
