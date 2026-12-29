@@ -1,52 +1,52 @@
 {
-    "shi": 0.27581,
-    "health_percent": 67.42,
-    "location": "DUBAI, UAE",
+    "shi": 0.50114,
+    "health_percent": 48.7,
+    "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "142:30:12",
     "bottlenecks": [
         {
-            "loc": "Suez, Egypt",
-            "deviation": "Canal transit restrictions and geopolitical tension"
+            "loc": "Mombasa, Kenya",
+            "deviation": "Port congestion and trade barriers"
         },
         {
-            "loc": "Frankfurt, Germany",
-            "deviation": "Energy grid chokepoint and high industrial debt"
+            "loc": "Karachi, Pakistan",
+            "deviation": "Circular debt and energy chokepoints"
         },
         {
-            "loc": "Jakarta, Indonesia",
-            "deviation": "Trade barriers and port congestion"
+            "loc": "Colombo, Sri Lanka",
+            "deviation": "Sovereign debt distress and import restrictions"
         }
     ],
     "high_shi": [
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory reform and anti-corruption transparency"
+            "loc": "Singapore, Singapore",
+            "protocol": "Digital trade facilitation and anti-corruption protocols"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Digital innovation and green energy policy integration"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and blockchain land registry"
         },
         {
-            "loc": "Austin, USA",
-            "protocol": "Semiconductor innovation and workforce development programs"
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone innovation and logistics automation"
         }
     ],
-    "scroller_feed": "CRITICAL: DUBAI, UAE TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE ACTIVE. MONITORING 47 ECONOMIC ZONES. BOTTLENECK PRESSURE RISING IN EURASIAN TRADE CORRIDORS. STABLE NODES SHOW +3.2% PROTOCOL EFFICIENCY GAIN.",
-    "last_updated": "2026-12-28 21:28:38",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: PORT THROUGHPUT DOWN 34% IN MOMBASA; ENERGY RATIONING ANNOUNCED IN KARACHI; SOVEREIGN BOND YIELDS SPIKE IN COLOMBO.",
+    "last_updated": "2026-12-29 03:56:41",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
-        "F": 1.05,
-        "T": 0.91,
-        "B": 2.33,
-        "C": 1.67
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.93,
+        "B": 2.4,
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3258,
+        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
+        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
+        "kama_compression_ratio": 0.513,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
