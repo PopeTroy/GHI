@@ -1,52 +1,52 @@
 {
-    "shi": 1.22412,
-    "health_percent": 72.4,
-    "location": "SINGAPORE, SINGAPORE",
+    "shi": 0.82579,
+    "health_percent": 42.57,
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:33:12",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Suez Canal, Egypt",
-            "deviation": "Energy chokepoint and trade barrier congestion"
+            "loc": "Karachi, Pakistan",
+            "deviation": "Port congestion and customs delays"
         },
         {
-            "loc": "Frankfurt, Germany",
-            "deviation": "High sovereign debt and grid instability"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Energy grid instability and fuel shortages"
         },
         {
-            "loc": "Jakarta, Indonesia",
-            "deviation": "Trade barriers and port infrastructure bottleneck"
+            "loc": "Yangon, Myanmar",
+            "deviation": "Trade barriers and import licensing restrictions"
         }
     ],
     "high_shi": [
         {
-            "loc": "Zurich, Switzerland",
-            "protocol": "Anti-corruption policy reforms and financial innovation"
+            "loc": "Singapore, Singapore",
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Digital governance and energy grid modernization"
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone policy reforms and innovation hub incentives"
         },
         {
-            "loc": "Vancouver, Canada",
-            "protocol": "Supply chain diversification and sustainable trade protocols"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance infrastructure and blockchain-based business registration"
         }
     ],
-    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | ALERT: GHI METRICS INDICATE CRITICAL SUPPLY CHAIN VULNERABILITY IN EU-ASIA CORRIDOR. SHI STABILITY HOLDING IN NORTHERN EUROPE AND NORTH AMERICA. MONITOR SUEZ DEVIATION AND FRANKFURT DEBT EXPOSURE.",
-    "last_updated": "2026-12-30 15:39:35",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34%; LAGOS DIESEL RESERVES CRITICAL; YANGON TEXTILE EXPORTS STALLED. GHI STABILITY INDEX TRENDING NEGATIVE.",
+    "last_updated": "2026-12-30 23:26:59",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.88,
-        "F": 1.05,
-        "T": 0.92,
-        "B": 1.25,
-        "C": 0.8
+        "P": 0.78,
+        "F": 1.12,
+        "T": 0.95,
+        "B": 1.34,
+        "C": 1.08
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
-        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.276,
+        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
+        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
+        "kama_compression_ratio": 0.5743,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
