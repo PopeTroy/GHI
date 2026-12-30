@@ -1,52 +1,52 @@
 {
-    "shi": 0.896,
-    "health_percent": 78.45,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "72:14:05",
+    "shi": 1.22412,
+    "health_percent": 72.4,
+    "location": "SINGAPORE, SINGAPORE",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:33:12",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt and aging grid infrastructure"
+            "loc": "Suez Canal, Egypt",
+            "deviation": "Energy chokepoint and trade barrier congestion"
         },
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Trade barriers: port congestion and forex restrictions"
+            "loc": "Frankfurt, Germany",
+            "deviation": "High sovereign debt and grid instability"
         },
         {
-            "loc": "Buenos Aires, Argentina",
-            "deviation": "High debt: sovereign default risk and currency controls"
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Trade barriers and port infrastructure bottleneck"
         }
     ],
     "high_shi": [
         {
-            "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade facilitation"
-        },
-        {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory stability and innovation hub"
+            "protocol": "Anti-corruption policy reforms and financial innovation"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance and blockchain public services"
+            "loc": "Helsinki, Finland",
+            "protocol": "Digital governance and energy grid modernization"
+        },
+        {
+            "loc": "Vancouver, Canada",
+            "protocol": "Supply chain diversification and sustainable trade protocols"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 94% CAPACITY. LAGOS PORT QUEUE EXCEEDS 72 HOURS. BUENOS AIRES BOND YIELDS SPIKE TO 28%. STABLE CORRIDORS: SINGAPORE-ZURICH-TALLINN PROTOCOL SYNC ACTIVE.",
-    "last_updated": "2026-12-30 07:52:14",
+    "scroller_feed": "CRITICAL: SINGAPORE, SINGAPORE TARGETED FOR SUPPLY CHAIN BREAK | ALERT: GHI METRICS INDICATE CRITICAL SUPPLY CHAIN VULNERABILITY IN EU-ASIA CORRIDOR. SHI STABILITY HOLDING IN NORTHERN EUROPE AND NORTH AMERICA. MONITOR SUEZ DEVIATION AND FRANKFURT DEBT EXPOSURE.",
+    "last_updated": "2026-12-30 15:39:35",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.25,
-        "F": 0.98,
-        "T": 1.12,
-        "B": 2.1,
-        "C": 1.05
+        "P": 0.88,
+        "F": 1.05,
+        "T": 0.92,
+        "B": 1.25,
+        "C": 0.8
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2155,
+        "kama_compression_ratio": 0.276,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
