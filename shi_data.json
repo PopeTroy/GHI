@@ -1,39 +1,39 @@
 {
     "shi": 0.55062,
-    "health_percent": 72.15,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:33:12",
+    "health_percent": 68.42,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Energy chokepoint: circular debt and grid instability"
-        },
-        {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers: port sanctions and logistics disruption"
-        },
-        {
             "loc": "Lagos, Nigeria",
-            "deviation": "High debt: sovereign debt servicing crowding out infrastructure"
+            "deviation": "Severe port congestion and customs delays"
+        },
+        {
+            "loc": "Karachi, Pakistan",
+            "deviation": "Circular debt and energy chokepoints"
+        },
+        {
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Trade barriers and logistics infrastructure gaps"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption and digital trade facilitation"
+            "protocol": "Automated customs clearance and anti-corruption digital ledger"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory resilience and innovation hubs"
+            "protocol": "Debt sustainability framework and financial innovation hub"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Education-driven policy reforms and green energy transition"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance reforms and blockchain-based public procurement"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR GRID COLLAPSE | ALERT: KARACHI GRID LOAD AT 94% CAPACITY | YANGON PORT DWELL TIME +300% | LAGOS DEBT-TO-GDP HITS 78% | SINGAPORE SHI INDEX RISES TO 92.1 | ZURICH FINTECH CORRIDOR EXPANDS | HELSINKI GREEN BOND ISSUANCE OVERSUBSCRIBED",
-    "last_updated": "2026-12-31 09:11:11",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS, NIGERIA FLAGGED AS PRIMARY HIGH-IMPACT LOCATION. SUPPLY CHAIN BREAK IMMINENT. BOTTLENECKS ACTIVE AT LAGOS PORTS, KARACHI ENERGY GRID, AND JAKARTA TRADE CORRIDORS. STABLE SHI NODES: SINGAPORE, ZURICH, TALLINN.",
+    "last_updated": "2026-12-31 17:13:15",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
@@ -46,7 +46,7 @@
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2785,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
