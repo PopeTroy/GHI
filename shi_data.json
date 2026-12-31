@@ -1,46 +1,46 @@
 {
-    "shi": 0.55062,
+    "shi": 1.27225,
     "health_percent": 68.42,
-    "location": "LAGOS, NIGERIA",
+    "location": "KARACHI, PAKISTAN",
     "collapse_type": "SUPPLY CHAIN BREAK",
     "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Severe port congestion and customs delays"
+            "loc": "Karachi, Pakistan",
+            "deviation": "Energy chokepoints and currency volatility"
         },
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Circular debt and energy chokepoints"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Port trade barriers and high sovereign debt"
         },
         {
             "loc": "Jakarta, Indonesia",
-            "deviation": "Trade barriers and logistics infrastructure gaps"
+            "deviation": "Logistics bottlenecks and regulatory delays"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
+            "protocol": "Anti-corruption and digital trade protocols"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Debt sustainability framework and financial innovation hub"
+            "protocol": "Financial stability and innovation protocols"
         },
         {
-            "loc": "Tallinn, Estonia",
-            "protocol": "E-governance reforms and blockchain-based public procurement"
+            "loc": "Helsinki, Finland",
+            "protocol": "Policy reform and green energy protocols"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | ALERT: LAGOS, NIGERIA FLAGGED AS PRIMARY HIGH-IMPACT LOCATION. SUPPLY CHAIN BREAK IMMINENT. BOTTLENECKS ACTIVE AT LAGOS PORTS, KARACHI ENERGY GRID, AND JAKARTA TRADE CORRIDORS. STABLE SHI NODES: SINGAPORE, ZURICH, TALLINN.",
-    "last_updated": "2026-12-31 17:13:15",
+    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | GHI ENGINE SCANNING GLOBAL NODES; INSTABILITY DETECTED IN SOUTH ASIAN TRADE CORRIDOR, ADVISING PROTOCOL DEPLOYMENT.",
+    "last_updated": "2026-12-31 22:41:24",
     "formula_metrics": {
         "N": 1.44,
         "P": 0.85,
         "F": 1.12,
         "T": 0.97,
-        "B": 2.3,
-        "C": 1.05
+        "B": 1.34,
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
