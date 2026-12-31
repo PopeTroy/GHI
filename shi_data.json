@@ -1,52 +1,52 @@
 {
-    "shi": 0.82579,
-    "health_percent": 42.57,
-    "location": "KARACHI, PAKISTAN",
+    "shi": 1.07946,
+    "health_percent": 67.4,
+    "location": "LAGOS, NIGERIA",
     "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:32:10",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
-            "deviation": "Port congestion and customs delays"
-        },
-        {
             "loc": "Lagos, Nigeria",
-            "deviation": "Energy grid instability and fuel shortages"
+            "deviation": "Port congestion and fuel subsidy removal causing logistics chokepoint"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Trade barriers and import licensing restrictions"
+            "loc": "Karachi, Pakistan",
+            "deviation": "External debt servicing exceeding 40% of revenue, import compression"
+        },
+        {
+            "loc": "Cairo, Egypt",
+            "deviation": "Currency devaluation and energy subsidy arrears disrupting industrial input supply"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Automated customs clearance and anti-corruption digital ledger"
-        },
-        {
-            "loc": "Dubai, UAE",
-            "protocol": "Free zone policy reforms and innovation hub incentives"
+            "protocol": "Digital trade documentation and anti-corruption e-procurement"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "E-governance infrastructure and blockchain-based business registration"
+            "protocol": "Blockchain-based public registry and 99% online government services"
+        },
+        {
+            "loc": "Dubai, UAE",
+            "protocol": "Free zone tax reforms and AI-driven customs pre-clearance"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34%; LAGOS DIESEL RESERVES CRITICAL; YANGON TEXTILE EXPORTS STALLED. GHI STABILITY INDEX TRENDING NEGATIVE.",
-    "last_updated": "2026-12-30 23:26:59",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: LAGOS PORT DWELL TIME UP 220%; KARACHI LC REJECTION RATE HITS 34%; CAIRO INDUSTRIAL OUTPUT DOWN 11% MOM. STABLE CORRIDORS: SINGAPORE-DUBAI TRADE LANE +8.3%, TALLINN E-CUSTOMS LATENCY <2S.",
+    "last_updated": "2026-12-31 01:58:15",
     "formula_metrics": {
         "N": 1.44,
-        "P": 0.78,
-        "F": 1.12,
-        "T": 0.95,
+        "P": 0.82,
+        "F": 0.91,
+        "T": 1.05,
         "B": 1.34,
-        "C": 1.08
+        "C": 0.78
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
-        "active_eye": "MANGEKYO_SPACE_TIME_ISOLATION",
-        "tailed_beast_chakra": "NINE_TAILS_KAMA_OVERDRIVE",
-        "kama_compression_ratio": 0.5743,
+        "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
+        "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
+        "kama_compression_ratio": 0.326,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
