@@ -1,52 +1,52 @@
 {
-    "shi": 0.48209,
-    "health_percent": 67.42,
-    "location": "LAGOS, NIGERIA",
-    "collapse_type": "GRID COLLAPSE",
-    "collapse_timer": "48:32:10",
+    "shi": 0.30355,
+    "health_percent": 67.34,
+    "location": "SHENZHEN, CHINA",
+    "collapse_type": "SUPPLY CHAIN BREAK",
+    "collapse_timer": "48:12:30",
     "bottlenecks": [
         {
-            "loc": "Lagos, Nigeria",
-            "deviation": "Energy chokepoint: national grid instability causing 12-hour daily outages"
-        },
-        {
             "loc": "Karachi, Pakistan",
-            "deviation": "Trade barrier: port congestion and customs delays increasing logistics cost by 34%"
+            "deviation": "Energy chokepoints and high sovereign debt"
         },
         {
-            "loc": "Cairo, Egypt",
-            "deviation": "High debt: sovereign debt service consuming 45% of annual revenue"
+            "loc": "Lagos, Nigeria",
+            "deviation": "Trade barriers and severe port congestion"
+        },
+        {
+            "loc": "Yangon, Myanmar",
+            "deviation": "Civil unrest and logistics disruption"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Anti-corruption digital procurement and trade facilitation"
+            "protocol": "Digital trade documentation and anti-corruption automation"
         },
         {
             "loc": "Tallinn, Estonia",
-            "protocol": "Policy reform: blockchain-based public administration and e-residency"
+            "protocol": "E-governance and blockchain land registry"
         },
         {
             "loc": "Dubai, UAE",
-            "protocol": "Innovation hub: free-zone regulatory sandbox and AI-driven customs"
+            "protocol": "Free zone policy reforms and innovation hubs"
         }
     ],
-    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR GRID COLLAPSE | GHI ALERT: LAGOS GRID STRESS AT 89%; KARACHI PORT BACKLOG HITS 14 DAYS; CAIRO DEBT SERVICING CROWDS OUT GROWTH CAPITAL. STABLE CORRIDORS: SINGAPORE, TALLINN, DUBAI SHOW SHI RESILIENCE.",
-    "last_updated": "2027-01-01 11:27:07",
+    "scroller_feed": "CRITICAL: SHENZHEN, CHINA TARGETED FOR SUPPLY CHAIN BREAK | GHI ALERT: SHI DECLINING IN SOUTHEAST ASIA; MONITOR PORT THROUGHPUT IN SINGAPORE AND ENERGY RESERVES IN KARACHI.",
+    "last_updated": "2027-01-01 18:58:35",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.25,
-        "F": 0.98,
-        "T": 1.1,
-        "B": 2.3,
+        "P": 0.85,
+        "F": 1.12,
+        "T": 0.93,
+        "B": 2.4,
         "C": 1.75
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.3258,
+        "kama_compression_ratio": 0.3266,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
