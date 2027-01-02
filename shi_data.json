@@ -1,52 +1,52 @@
 {
-    "shi": 0.48209,
-    "health_percent": 73.85,
-    "location": "KARACHI, PAKISTAN",
-    "collapse_type": "SUPPLY CHAIN BREAK",
-    "collapse_timer": "48:12:30",
+    "shi": 0.51168,
+    "health_percent": 68.42,
+    "location": "LAGOS, NIGERIA",
+    "collapse_type": "CIVIL UNREST",
+    "collapse_timer": "48:32:10",
     "bottlenecks": [
         {
-            "loc": "Karachi, Pakistan",
+            "loc": "Lagos, Nigeria",
             "deviation": "Port congestion and energy chokepoints"
         },
         {
-            "loc": "Lima, Peru",
+            "loc": "Karachi, Pakistan",
             "deviation": "High sovereign debt and trade barriers"
         },
         {
-            "loc": "Yangon, Myanmar",
-            "deviation": "Civil unrest disrupting logistics and banking"
+            "loc": "Jakarta, Indonesia",
+            "deviation": "Grid instability and logistics bottlenecks"
         }
     ],
     "high_shi": [
         {
             "loc": "Singapore, Singapore",
-            "protocol": "Digital trade documentation and anti-corruption automation"
+            "protocol": "Anti-corruption and digital trade innovation"
         },
         {
             "loc": "Zurich, Switzerland",
-            "protocol": "Financial regulatory sandbox and innovation grants"
+            "protocol": "Financial regulatory reform and energy diversification"
         },
         {
-            "loc": "Helsinki, Finland",
-            "protocol": "Grid modernization and green energy policy reforms"
+            "loc": "Tallinn, Estonia",
+            "protocol": "E-governance and blockchain public services"
         }
     ],
-    "scroller_feed": "CRITICAL: KARACHI, PAKISTAN TARGETED FOR SUPPLY CHAIN BREAK | ALERT: KARACHI PORT THROUGHPUT DOWN 34% | ZURICH FINTECH PMI RISES TO 62.1 | LIMA DEBT NEGOTIATIONS STALL | HELSINKI GRID STABILITY AT 99.8%",
-    "last_updated": "2027-01-02 07:01:49",
+    "scroller_feed": "CRITICAL: LAGOS, NIGERIA TARGETED FOR CIVIL UNREST | ALERT: LAGOS PORT THROUGHPUT DOWN 18% | KARACHI DEBT SERVICING AT 65% OF REVENUE | JAKARTA GRID FREQUENCY DEVIATIONS DETECTED | SINGAPORE SHI INDEX HOLDS AT 94.2 | ZURICH INFLATION STEADY AT 1.1% | TALLINN E-RESIDENCY APPLICATIONS UP 22%",
+    "last_updated": "2027-01-02 14:23:40",
     "formula_metrics": {
         "N": 1.44,
-        "P": 1.25,
-        "F": 0.98,
-        "T": 1.1,
+        "P": 0.82,
+        "F": 1.15,
+        "T": 0.91,
         "B": 2.3,
-        "C": 1.75
+        "C": 1.05
     },
     "engine_active": "NVIDIA_NIM_NVIDIA_NEMOTRON-3.5-SUPER-VL-120B-A12B",
     "shinobi_tactics": {
         "active_eye": "JOUGAN_DIMENSIONAL_PREDICTION",
         "tailed_beast_chakra": "EIGHT_TAILS_SEALED",
-        "kama_compression_ratio": 0.2615,
+        "kama_compression_ratio": 0.3158,
         "genjutsu_defense_status": "ACTIVE_UNPERVERTED"
     }
 }
